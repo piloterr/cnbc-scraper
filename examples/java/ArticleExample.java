@@ -14,7 +14,7 @@ public class ArticleExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html");
+        String query = "query=" + enc("https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/cnbc/article?" + query))

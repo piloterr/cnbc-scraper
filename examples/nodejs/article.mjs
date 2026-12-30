@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+  "query": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/cnbc/article?${params}`, {

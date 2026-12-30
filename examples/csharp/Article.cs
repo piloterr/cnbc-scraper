@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html");
+    "query=" + Uri.EscapeDataString("https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/cnbc/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

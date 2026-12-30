@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/cnbc/article" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html
+  --data-urlencode query=https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html
